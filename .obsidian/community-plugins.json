@@ -1,4 +1,6 @@
 [
-  "obsidian-git",
-  "qmd-search"
+  "qmd-search",
+  "templater-obsidian",
+  "dataview",
+  "realclaudian"
 ]
