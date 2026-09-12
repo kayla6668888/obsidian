@@ -1,0 +1,21 @@
+{
+  "qmdBinaryPath": "qmd",
+  "collectionName": "",
+  "indexName": null,
+  "fileMask": "**/*.md",
+  "debounceMs": 45000,
+  "enablePeriodicUpdates": true,
+  "periodicUpdateMinutes": 15,
+  "defaultSearchMode": "semantic",
+  "fallbackOnSemanticFailure": true,
+  "fallbackOnZeroResults": false,
+  "showEmbeddingsBanner": true,
+  "autoGenerateEmbeddings": true,
+  "enableRibbonIcon": true,
+  "enableSearchPane": false,
+  "showScoresInResults": true,
+  "lastIndexUpdateTime": null,
+  "lastEmbeddingRunTime": null,
+  "lastSearchMode": null,
+  "lastError": "2026-09-12T15:07:19.922Z: Command failed: \"qmd\" status\n'\"qmd\"' �����ڲ����ⲿ���Ҳ���ǿ����еĳ���\r\n���������ļ���\r\n"
+}
