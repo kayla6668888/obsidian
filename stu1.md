@@ -9,11 +9,13 @@
 ### Day 1(周一)
 - [ ] Linux:学习 `chmod`、`chown`、`useradd`、`usermod`,动手在虚拟机/云实例上练习
 - [ ] Git:学习 `git clone`/`add`/`commit`/`push`/`pull`,在GitHub建一个测试仓库走一遍流程
+- [ ] <img width="342" height="132" alt="image" src="https://github.com/user-attachments/assets/344bb25d-d643-4f32-bc7c-dba26bfe3c4d" />
+
 - [ ] 英语:整理5个外贸真实场景的中英对照句子
 
 **🧠 自测题**
-1. `chmod 755` 分别代表拥有者、群组、其他人什么权限? 
-2. `git commit` 和 `git push` 的区别是什么?
+1. `chmod 755` 分别代表拥有者、群组、其他人什么权限? （读写执行、读执行、读执行）
+2. `git commit` 和 `git push` 的区别是什么?（本地操作提交到本地、联网操作提交到远程）
 3. 说出你今天写的5句英语场景中的任意2句(脱稿默写)
 
 > [!note]- 参考答案
